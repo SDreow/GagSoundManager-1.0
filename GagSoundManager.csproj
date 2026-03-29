@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GagSoundManager</AssemblyName>
+    <RootNamespace>GagSoundManager</RootNamespace>
+    <!-- Single-file exe, nevyžaduje .NET na cílovém PC -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <!-- Compress bundled runtime files → ~65-75 MB instead of ~100 MB -->
+    <!-- NOTE: WinForms does not support full IL trimming (NETSDK1175) -->
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <!-- Výstup přímo vedle GagCustomSoundpack\ -->
+    <PublishDir>..\</PublishDir>
+    <!-- Vyžadováno LibraryImportAttribute (source-gen P/Invoke) -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+</Project>
